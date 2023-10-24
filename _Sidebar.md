@@ -1,11 +1,5 @@
-<details>
+<details><summary>Does work</summary>
 
-<summary>
-
-[does this work?](https://hello.ca)
-
-</summary>
-
-hi
+[hi](https://hello.ca)
 
 </details>
