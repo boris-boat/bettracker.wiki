@@ -1,4 +1,6 @@
-<details><summary>
+<details>
+
+<summary>
 
 [does this work?](https://hello.ca)
 
